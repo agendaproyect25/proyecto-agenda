@@ -1,3 +1,4 @@
+
 from model import controller
 
 controller.crear_contacto("juan bello","123456789","juan13@hotmail.com","calle falsa b12 c14")
